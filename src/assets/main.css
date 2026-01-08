@@ -1,0 +1,109 @@
+@import 'reset-css';
+
+/* 全局样式 - 符合飞书设计规范 */
+* {
+  box-sizing: border-box;
+}
+
+/* 样式主题 CSS 变量（默认亚马逊风格） */
+:root {
+  /* 主背景色 */
+  --style-bg-primary: #FFFFFF;
+  --style-bg-content: #F8F8F8;
+  
+  /* 强调色 */
+  --style-color-accent: #FF9900;
+  --style-color-secondary: #FFE6CC;
+  --style-color-assistant: #146EB4;
+  
+  /* 文本色 */
+  --style-text-primary: #333333;
+  --style-text-secondary: #666666;
+  --style-text-placeholder: #999999;
+  
+  /* 边框和分割线 */
+  --style-border: #DDDDDD;
+  
+  /* 渐变 */
+  --style-gradient-main: linear-gradient(135deg, #FF9900 0%, #FFB84D 100%);
+  
+  /* 卡片阴影 */
+  --style-card-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  
+  /* 交互效果 */
+  --style-hover-bg: rgba(255, 153, 0, 0.08);
+  --style-active-bg: rgba(255, 153, 0, 0.15);
+}
+
+body {
+  /* 飞书推荐字体 - 中英文环境 */
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Tahoma, 'PingFang SC', 'Microsoft Yahei', Arial, 'Hiragino Sans GB', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--style-text-primary);
+  background-color: var(--style-bg-primary);
+}
+
+/* 日文环境字体 */
+:lang(ja) body {
+  font-family: 'ヒラギノ角ゴ Pro W3', 'Hiragino Kaku Gothic Pro', 'Yu Gothic UI', '游ゴシック体', 'Noto Sans Japanese', 'Microsoft Jhenghei UI', 'Microsoft Yahei UI', 'ＭＳ Ｐゴシック', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+/* 滚动条样式 - 简洁 */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--style-border);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #BBBBBB;
+}
+
+/* Element Plus 弹出层样式 */
+.el-select-dropdown,
+.el-popper {
+  background-color: var(--style-bg-primary) !important;
+  border: 1px solid var(--style-border) !important;
+  box-shadow: var(--style-card-shadow) !important;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+  border-radius: 8px;
+}
+
+.el-select-dropdown__item {
+  color: var(--style-text-primary) !important;
+  background-color: transparent !important;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.el-select-dropdown__item:hover {
+  background-color: var(--style-hover-bg) !important;
+  color: var(--style-text-primary) !important;
+}
+
+.el-select-dropdown__item.selected {
+  color: var(--style-color-accent) !important;
+  background-color: var(--style-hover-bg) !important;
+  font-weight: 500;
+}
+
+/* Element Plus 消息提示 */
+.el-message {
+  background-color: var(--style-bg-primary) !important;
+  border-color: var(--style-border) !important;
+}
+
+.el-message__content {
+  color: var(--style-text-primary) !important;
+}
+
